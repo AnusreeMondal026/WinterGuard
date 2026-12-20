@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WinterGuard — Live AWS demo</title><link rel="icon" href="../../assets/favicon.png">
+<link rel="stylesheet" href="../../styles.css"><link rel="stylesheet" href="../../theme-light.css"><link rel="stylesheet" href="live.css">
+</head><body>
+<div class="topbar-note">Welfare-monitoring prototype &middot; Not an emergency service &mdash; in an emergency, call <strong>112</strong></div>
+<header class="site-header scrolled"><div class="shell nav-wrap"><a class="brand" href="../../index.html"><img class="brand-logo" src="../../assets/logo.png" alt="WinterGuard" height="52"></a>
+<span class="conn" id="conn">Connecting…</span><a class="btn btn-outline" href="../../index.html">← Back to website</a></div></header>
+<main class="shell live" id="live">
+<section id="setup" hidden class="card"><h1>Connect your AWS backend</h1>
+<p>This page talks to the real WinterGuard API (API Gateway → Lambda → DynamoDB → SNS). No API URL is configured yet.</p>
+<ol><li><code>cd backend &amp;&amp; sam build &amp;&amp; sam deploy --guided</code></li><li>Copy the <b>ApiUrl</b> output into <code>config.js</code> (or open <code>live.html?api=&lt;ApiUrl&gt;</code>).</li><li>Reload this page.</li></ol>
+<p class="muted">No AWS account yet? Run <code>python backend/local_server.py</code> and open <code>live.html?api=http://localhost:8787</code> (same Lambda code, emulated services).</p></section>
+<div id="main" hidden>
+<div class="head"><div><p class="eyebrow">LIVE AWS DEMO</p><h1>Escalation, end to end</h1><p class="muted">Every click below is a real API call. Reminders and escalations are driven by the scheduler, not by this page.</p></div>
+<div class="head-actions"><label class="auto"><input type="checkbox" id="auto" checked> Run scheduler tick every 3 s <small>(demo shortcut; in AWS an EventBridge schedule runs it every minute)</small></label><button class="btn btn-outline" id="reset">Reset demo</button></div></div>
+<div class="grid">
+<section class="card"><h2>1 · Ramesh Kumar's phone</h2><p class="muted">Elderly user view. Large buttons, no typing.</p>
+<div class="phone"><b id="status" class="pill">No check-in yet</b>
+<button class="btn btn-primary" id="start">Send today's check-in</button>
+<button class="big ok" data-r="SAFE">✓ I am okay</button><button class="big help" data-r="HELP">♡ I need assistance</button><button class="big sos" data-r="SOS">✆ Emergency help</button>
+<p class="note" id="msg"></p></div>
+<h3>Escalation clock</h3><div id="clock" class="clock"></div></section>
+<section class="card"><h2>2 · Caregiver actions</h2><p class="muted">Acknowledging is not resolving.</p><div id="inc"><p class="muted">No incident. Let a check-in go unanswered, or press “I need assistance” / “Emergency help”.</p></div></section>
+<section class="card wide"><h2>3 · Incident timeline</h2><ol id="tl" class="tl"></ol></section>
+<section class="card wide"><h2>4 · Notifications (one record per incident + stage + recipient)</h2><div class="scroll"><table><thead><tr><th>Time</th><th>To</th><th>Stage</th><th>SNS status</th><th>SNS message ID</th></tr></thead><tbody id="nt"></tbody></table></div></section>
+</div></div></main>
+<script src="config.js"></script><script src="live.js"></script></body></html>
