@@ -1,0 +1,68 @@
+/* WinterGuard — light professional theme (loads last) */
+:root{--bg:#f5f8fc;--card:#fff;--card2:#f3f7fb;--line:#e0e8f1;--muted:#5b6b88;--ink:#0b1b4d;--teal:#0b7a8c;--sky:#7ec8e3;--orange:#f7931e;--shadow:0 20px 50px #0b1b4d1f;color:var(--ink);background:var(--bg)}
+body{background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,textarea:focus-visible{outline-color:var(--teal)}
+.topbar-note{background:var(--ink);color:#d6e4f2;text-align:center;font-size:12.5px;padding:8px 16px;line-height:1.4;position:relative;z-index:12}.topbar-note strong{color:#ffc46b}
+.brand-logo{height:52px;width:auto;display:block}.brand{gap:0}.brand-sub{font-size:9px;letter-spacing:1.4px;color:#8a98b2;font-weight:700;margin-top:0}
+.site-header{background:#ffffffe6;border-bottom:1px solid var(--line);transition:box-shadow .3s}.site-header.scrolled{box-shadow:0 8px 30px #0b1b4d14}
+.nav-wrap{height:80px}.main-nav{color:#35466b}.main-nav a{position:relative;padding:6px 0}.main-nav a:hover{color:var(--teal)}
+.main-nav a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:var(--orange);transform:scaleX(0);transition:transform .25s}.main-nav a:hover::after{transform:scaleX(1)}
+.btn-primary{background:linear-gradient(135deg,#0b2a6b,#0b7a8c);border:0;box-shadow:0 10px 26px #0b2a6b33;color:#fff}.btn-primary:hover{box-shadow:0 14px 32px #0b7a8c55}
+.btn-outline{background:#fff;color:var(--ink);border:1px solid #cdd9e8}.btn-outline:hover{background:#eef4fa;border-color:#b3c6dc}
+.icon-btn{background:#fff;color:var(--ink);border-color:#d3deeb}
+.eyebrow{color:#c2650a}.pulse-dot,.status-dot{background:var(--orange);box-shadow:0 0 0 4px #f7931e22}
+#landing{background:radial-gradient(50% 600px at 85% 200px,#7ec8e340,transparent 70%),radial-gradient(40% 500px at 0% 560px,#f7931e12,transparent 70%) no-repeat}
+.hero h1{color:var(--ink)}.gradient-text{background:linear-gradient(100deg,#f7931e,#e8590c);-webkit-background-clip:text;background-clip:text;color:#e8730c;-webkit-text-fill-color:transparent}
+.hero-lede{color:#4a5b7c}.trust-line{color:var(--muted)}.trust-line svg{color:var(--teal)}.trust-divider{background:#d5e0ec}
+.hero-visual::before{background:radial-gradient(ellipse,#7ec8e355,transparent 70%)}
+.image-frame{border:6px solid #fff;background:#dfe9f3;box-shadow:var(--shadow)}.image-frame:after{background:linear-gradient(transparent,#0b1b4dbb)}
+.benefits-strip{background:#fff;border-color:var(--line);box-shadow:0 10px 36px #0b1b4d0f}.benefits-strip>div+div{border-left-color:var(--line)}
+.strip-icon{background:#e6f4f8;color:var(--teal)}.benefits-strip small,.section-heading>p:last-child,.feature-copy>p:not(.eyebrow),.feature-item p,.tech-grid p,.faq-list p,.footer-wrap p,.panel-head p{color:var(--muted)}
+.section:nth-of-type(even){background:transparent}
+.step-card,.tech-grid article{background:#fff;border:1px solid var(--line);box-shadow:0 8px 28px #0b1b4d0d}
+.step-card p{color:var(--muted)}.step-icon{background:#e8f3fb;border-color:#cfe3f2;color:var(--teal)}.step-foot{color:#35466b}
+.status-dot.green{background:#22a06b}.status-dot.amber{background:#f5b324}.status-dot.orange{background:#ea6a2a}
+.step-card:hover,.tech-grid article:hover{box-shadow:0 24px 50px #0b1b4d22,0 0 0 1px #0b7a8c44}
+.feature-section{background:linear-gradient(180deg,#eaf3fa,#f5f8fc);border-block:1px solid var(--line)}
+.feature-item>[data-icon]{background:#e6f4f8;color:var(--teal)}
+.timeline-panel{background:#fff;border-color:var(--line);box-shadow:0 24px 60px #0b1b4d1a}.panel-head{border-bottom-color:var(--line)}.app-logo-mini{background:#e6f4f8;color:var(--teal)}
+.status.green{background:#dff5ea;color:#157347}.status.amber{background:#fff0d3;color:#9a5b08}.status.orange{background:#ffe6d6;color:#a8400c}.status.red{background:#fde3e6;color:#a4243b}.status.gray{background:#eaf0f6;color:#4a5b7c}
+.tl-icon{background:#eef2f8;color:#6b7a96}.tl-icon.green{background:#dff5ea;color:#157347}.tl-icon.amber{background:#fff0d3;color:#a8650a}.tl-icon.orange{background:#ffe6d6;color:#b8480f}
+.tl-row:not(:last-child)::after{background:#dbe5f0}.tl-row p,.tl-row time{color:#6b7a96}
+.panel-note,.tech-note{background:#eef4fa;color:#4a5b7c}
+.tech-icon{color:#d97706;background:#fff0dc}.tech-icon.purple{color:#5b43c7;background:#ece8ff}.tech-icon.blue{color:#2563eb;background:#e3efff}.tech-icon.pink{color:#c2417c;background:#ffe6f1}.tech-grid small{color:#7a8aa5}
+.cta-section{background:radial-gradient(ellipse at 90% 10%,#7ec8e340,transparent 60%),linear-gradient(120deg,#0b1b4d,#0b4a7a 70%,#0b7a8c);border:0;color:#fff;box-shadow:0 24px 60px #0b1b4d33}.cta-section p{color:#d4e6f2}
+.cta-section .btn-primary{background:var(--orange);color:#0b1b4d;box-shadow:0 10px 26px #f7931e55}
+.faq-list details{border-bottom-color:var(--line)}.faq-list summary:after{color:var(--teal)}
+.site-footer{background:#fff;border-top:1px solid var(--line)}
+.float-card{background:#ffffffee;border:1px solid var(--line);color:var(--ink);box-shadow:0 20px 44px #0b1b4d29}.float-card small{color:var(--muted)}
+.ring{border-color:#7ec8e399;box-shadow:0 0 40px #7ec8e333}.ring.r2{border-color:#f7931e55}
+.glow{background:radial-gradient(closest-side,#7ec8e355,#f7931e1f 55%,transparent)}
+.photo{box-shadow:0 40px 80px #0b1b4d3a}
+@media(max-width:790px){.main-nav{background:#fff;border-bottom:1px solid var(--line);box-shadow:0 20px 30px #0b1b4d1a}.brand-logo{height:42px}.nav-wrap{height:68px}.benefits-strip>div+div{border-top-color:var(--line)}}
+
+/* ---- workspace app ---- */
+.app-shell{background:var(--bg)}
+.sidebar{background:#fff;color:var(--ink);border-right:1px solid var(--line)}.app-brand{flex-direction:column;align-items:flex-start;gap:6px;margin-bottom:16px}.app-brand .brand-logo{height:44px}
+.demo-label{background:#eef4fa;color:#4a5b7c}.nav-label{color:#8a98b2}
+.app-nav button{color:#4a5b7c}.app-nav button:hover{background:#eef4fa;color:var(--ink)}.app-nav button.active{background:#e6f4f8;color:#0b5a86;border-left-color:var(--teal)}
+.app-nav button #incident-badge{background:#ffe3e0;color:#b42318}
+.sidebar-footer{background:#eef4fa;color:var(--teal)}.sidebar-footer strong{color:var(--ink)}.sidebar-footer small{color:var(--muted)}
+.back-home{color:var(--muted)}.back-home:hover{color:var(--ink)}
+.app-topbar{border-bottom-color:var(--line)}.app-crumb{color:var(--ink)}
+.weather-tag{background:#e6f4f8;border-color:#bfe0ea;color:#0b5a86}.account-btn{background:#e6f4f8;color:#0b5a86;border-color:#bfe0ea}.app-menu{background:#eef4fa;color:var(--ink)}
+.app-page .btn-primary,.app-main .btn-primary{background:linear-gradient(135deg,#0b2a6b,#0b7a8c)}
+.app-main .btn-outline:hover{background:#eef4fa}
+.app-heading .eyebrow{color:#c2650a}.app-heading p,.app-card p,.app-card .subline,.checkin-card>p,.person-detail small,.metric small,.metric-top{color:var(--muted)}
+.app-card,.metric{border-color:var(--line);box-shadow:0 6px 22px #0b1b4d0d}
+.app-notice{background:#e8f3fb;color:#0b4a73;border-color:#cfe3f2}.app-notice.warning{background:#fff2df;color:#78511e;border-color:#f6dfb6}.app-notice.danger{background:#fff0f0;color:#9b2642;border-color:#f4c7cf}
+.checkin-avatar,.metric-icon,.person-avatar,.app-timeline .tl-icon,.dash-weather .weather-icon{background:#e6f4f8;color:var(--teal)}
+.person-avatar.alt{background:#fff0df;color:#aa7140}.metric-icon.green{background:#e2f5e9;color:#237349}.metric-icon.amber{background:#fff0d6;color:#a86d14}.metric-icon.red{background:#ffe4e8;color:#b43f52}
+.chip{background:#f3f7fb;border-color:var(--line);color:#4a5b7c}.chip.active{background:#e6f4f8;color:#0b5a86;border-color:#bfe0ea}
+.text-btn{color:var(--teal)}.incident-selector.active{border-color:var(--teal);background:#f2fafc}
+.switch input:checked+span{background:var(--teal)}.data-table th{background:#f3f7fb;color:#6b7a96}
+.clock-display{background:linear-gradient(145deg,#0b1b4d,#0b6a8c)}.sim-status{background:#f3f7fb}
+#toast{background:var(--ink);border-color:#27407f}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--teal);outline:2px solid #0b7a8c33}
+
+.tech-note code{background:#fff;padding:1px 6px;border-radius:5px}

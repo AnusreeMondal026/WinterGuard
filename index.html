@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f8fc">
+  <meta name="description" content="WinterGuard is a cold-wave welfare check-in and caregiver coordination prototype.">
+  <title>WinterGuard — No one left alone in the cold</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="enhance.css"><link rel="stylesheet" href="theme-light.css">
+</head>
+<body>
+<canvas id="snow-canvas" aria-hidden="true"></canvas>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="topbar-note">Welfare-monitoring prototype &middot; Not an emergency service &mdash; in an emergency, call <strong>112</strong></div>
+<header class="site-header" id="site-header">
+  <div class="shell nav-wrap">
+    <a class="brand" href="#home" aria-label="WinterGuard home"><img class="brand-logo" src="assets/logo.png" alt="WinterGuard" width="220" height="52"></a>
+    <button class="menu-toggle icon-btn" id="menu-toggle" aria-label="Open navigation" aria-expanded="false" data-icon="menu"></button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#how-it-works">How it works</a><a href="#features">Features</a><a href="#technology">Technology</a>
+    </nav>
+    <button class="btn btn-primary nav-cta" data-route="app/checkin">Open check-in <span data-icon="heart"></span></button>
+  </div>
+</header>
+<main id="main">
+<div id="landing">
+<section class="hero shell" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="pulse-dot"></span> COLD-WAVE WELFARE PROTOTYPE</div>
+    <h1>No one should face<br class="desktop-br"> the cold <span class="gradient-text">alone.</span></h1>
+    <p class="hero-lede">One daily check-in. Peace of mind for the whole family. WinterGuard connects older adults with their loved ones during cold waves, and knows when a missed response needs attention.</p>
+    <div class="hero-actions"><button class="btn btn-primary btn-lg" data-route="app/checkin">Try the daily check-in <span data-icon="check"></span></button><button class="btn btn-outline btn-lg" data-route="app/dashboard"><span data-icon="layout"></span> Family dashboard</button></div>
+    <div class="trust-line"><span data-icon="shield"></span> Privacy-first design <span class="trust-divider"></span><span data-icon="bell"></span> Thoughtful escalation</div>
+  </div>
+  <div class="hero-visual">
+    <div class="image-frame"><img src="assets/winter-care.webp" alt="Older woman wrapped in a warm shawl, smiling at her phone in her home" width="768" height="960"><span class="image-caption"><span class="pulse-dot"></span> Daily wellbeing, simply confirmed.</span></div>
+    <div class="hero-notification glass"><div class="notification-icon" data-icon="check-circle"></div><div><span class="tiny">DAILY CHECK-IN</span><strong>I'm doing well today.</strong><small>Response recorded · 9:05 AM</small></div></div>
+    <div class="weather-glass glass"><div class="weather-icon" data-icon="snowflake"></div><div><strong>Cold-wave monitoring</strong><small>Demo mode active</small></div></div>
+  </div>
+</section>
+<div class="shell benefits-strip">
+  <div><span class="strip-icon" data-icon="smartphone"></span><div><strong>One-tap check-ins</strong><small>Designed for everyone</small></div></div>
+  <div><span class="strip-icon" data-icon="clock"></span><div><strong>Right-time alerts</strong><small>Reminders before escalation</small></div></div>
+  <div><span class="strip-icon" data-icon="users"></span><div><strong>Connected caregivers</strong><small>Clear responsibility and follow-up</small></div></div>
+</div>
+<section class="section shell" id="how-it-works">
+  <div class="section-heading"><p class="eyebrow">HOW IT WORKS</p><h2>Simple care.<br> <span class="gradient-text">Smarter follow-up.</span></h2><p>From a morning hello to making sure someone is safe, the process is easy for older adults and transparent for families.</p></div>
+  <div class="steps">
+    <article class="step-card"><div class="step-icon" data-icon="calendar"></div><h3>Check in every day</h3><p>A gentle reminder arrives at the chosen time. One large button confirms wellbeing or requests help.</p><span class="step-foot"><span class="status-dot green"></span> Daily check-in</span></article>
+    <article class="step-card"><div class="step-icon" data-icon="clock"></div><h3>Allow a grace period</h3><p>A missed response triggers a reminder first, so everyday delays don't become unnecessary family alerts.</p><span class="step-foot"><span class="status-dot amber"></span> Reminder</span></article>
+    <article class="step-card"><div class="step-icon" data-icon="bell-ring"></div><h3>Escalate thoughtfully</h3><p>If there's still no response, the primary caregiver is notified. Unanswered incidents move to the next contact.</p><span class="step-foot"><span class="status-dot orange"></span> Caregiver alerted</span></article>
+    <article class="step-card"><div class="step-icon" data-icon="heart-hand"></div><h3>Verify and resolve</h3><p>Caregivers acknowledge the alert, directly confirm wellbeing, and record the outcome.</p><span class="step-foot"><span class="status-dot green"></span> Verified resolution</span></article>
+  </div>
+</section>
+<section class="section feature-section" id="features">
+  <div class="shell feature-layout">
+    <div class="feature-copy"><p class="eyebrow">BUILT AROUND REAL LIFE</p><h2>Care without<br> <span class="gradient-text">alert fatigue.</span></h2><p>Not every delay is an emergency. WinterGuard's escalation engine gives each incident the right attention, without repeated alerts for the same event.</p>
+    <div class="feature-item"><span data-icon="shield"></span><div><h3>One incident, one timeline</h3><p>Related notifications stay together, from the first missed response to verified resolution.</p></div></div>
+    <div class="feature-item"><span data-icon="users"></span><div><h3>Caregiver responsibility</h3><p>Acknowledging a concern does not automatically resolve it. A follow-up deadline stays in place.</p></div></div>
+    <div class="feature-item"><span data-icon="alert"></span><div><h3>Urgent help, without delay</h3><p>An explicit help request bypasses reminder stages. Never wait for the app during an emergency.</p></div></div>
+    <button class="btn btn-primary" data-route="app/simulation">Explore the escalation demo</button></div>
+    <div class="timeline-panel">
+      <div class="panel-head"><div class="app-logo-mini" data-icon="shield"></div><div><h3>Incident timeline</h3><p>Example missed check-in</p></div><span class="status amber">In progress</span></div>
+      <div class="timeline-static">
+        <div class="tl-row"><div class="tl-icon green" data-icon="check"></div><div><strong>Check-in sent</strong><p>Scheduled morning welfare check</p></div><time>09:00</time></div>
+        <div class="tl-row"><div class="tl-icon amber" data-icon="clock"></div><div><strong>Gentle reminder</strong><p>No response yet</p></div><time>09:30</time></div>
+        <div class="tl-row"><div class="tl-icon orange" data-icon="bell"></div><div><strong>Primary caregiver alerted</strong><p>Awaiting acknowledgement</p></div><time>10:00</time></div>
+        <div class="tl-row muted"><div class="tl-icon" data-icon="users"></div><div><strong>Backup caregiver</strong><p>Only if still unresolved</p></div><time>10:15</time></div>
+        <div class="tl-row muted"><div class="tl-icon" data-icon="check-circle"></div><div><strong>Safety verified</strong><p>Incident closed after confirmation</p></div><time>—</time></div>
+      </div>
+      <div class="panel-note"><span data-icon="info"></span> Example timings only; configure an agreed care plan.</div>
+    </div>
+  </div>
+</section>
+<section class="section shell tech-section" id="technology">
+  <div class="section-heading"><p class="eyebrow">THE AWS ARCHITECTURE</p><h2>Designed for the <span class="gradient-text">cloud.</span></h2><p>A serverless AWS backend runs the workflow: Amazon EventBridge Scheduler, AWS Lambda, Amazon DynamoDB, Amazon SNS and Amazon API Gateway, deployed with AWS SAM.</p></div>
+  <div class="tech-grid">
+    <article><span class="tech-icon" data-icon="calendar"></span><small>AMAZON EVENTBRIDGE</small><h3>Schedule</h3><p>Create timed check-ins and process due escalation deadlines.</p></article>
+    <article><span class="tech-icon purple" data-icon="bolt"></span><small>AWS LAMBDA</small><h3>Decide</h3><p>Evaluate responses, risk, deadlines and caregiver availability.</p></article>
+    <article><span class="tech-icon blue" data-icon="database"></span><small>AMAZON DYNAMODB</small><h3>Remember</h3><p>Store profiles, check-ins, incidents and unique notification records.</p></article>
+    <article><span class="tech-icon pink" data-icon="bell"></span><small>AMAZON SNS</small><h3>Notify</h3><p>Send targeted alerts through configured communication channels.</p></article>
+  </div>
+  <p class="tech-note"><span data-icon="info"></span> This website is an interactive demo that runs in your browser. The AWS serverless backend is in the <code>backend/</code> folder and is deployed with AWS SAM.</p>
+</section>
+<section class="shell cta-section"><div><h2>Make every check-in count.</h2><p>Try the experience from an older adult's or a caregiver's perspective.</p></div><button class="btn btn-primary btn-lg" data-route="app/checkin">Experience WinterGuard</button></section>
+<section class="section shell faq-section" id="faq"><div><p class="eyebrow">COMMON QUESTIONS</p><h2>Good to know.</h2></div><div class="faq-list">
+<details><summary>What happens if somebody misses a check-in?</summary><p>The prototype sends a simulated reminder, then escalates to the primary and backup caregivers according to the example deadlines. The incident remains open until wellbeing is verified.</p></details>
+<details><summary>Does this work as an emergency service?</summary><p>No. WinterGuard is a welfare-monitoring concept, not emergency dispatch or medical care. In an emergency, contact local emergency services directly.</p></details>
+<details><summary>Can an older adult use this without typing?</summary><p>Yes. The check-in screen uses three large buttons and supports English, Hindi and Bengali for the core check-in flow.</p></details>
+<details><summary>Are test notifications real?</summary><p>No. All data and notifications in this website demo are simulated and stay in your browser. Do not enter real personal or emergency information.</p></details>
+</div></section>
+<footer class="site-footer"><div class="shell footer-wrap"><a class="brand" href="#home"><img class="brand-logo" src="assets/logo.png" alt="WinterGuard" width="220" height="52"></a><p>A welfare monitoring prototype. Not a replacement for emergency services.</p><button class="btn btn-outline" data-route="app/settings">Demo settings</button></div></footer>
+</div>
+<div id="app" hidden>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand app-brand" href="#home"><img class="brand-logo" src="assets/logo.png" alt="WinterGuard" width="220" height="52"><small class="brand-sub">CARE WORKSPACE</small></a>
+      <div class="demo-label"><span class="pulse-dot"></span> Demo workspace</div>
+      <p class="nav-label">CARE</p>
+      <nav class="app-nav" aria-label="Workspace">
+        <button data-route="app/checkin"><span data-icon="heart"></span>Daily check-in</button>
+        <button data-route="app/dashboard"><span data-icon="layout"></span>Family dashboard</button>
+        <button data-route="app/incidents"><span data-icon="bell-ring"></span>Incidents <span id="incident-badge"></span></button>
+        <button data-route="app/history"><span data-icon="clock"></span>Check-in history</button>
+      </nav>
+      <p class="nav-label">MANAGE</p>
+      <nav class="app-nav" aria-label="Management"><button data-route="app/contacts"><span data-icon="users"></span>Caregivers</button><button data-route="app/settings"><span data-icon="settings"></span>Settings</button><button data-route="app/simulation"><span data-icon="play"></span>Escalation simulator</button></nav>
+      <div class="sidebar-footer"><span data-icon="shield"></span><div><strong>Simulation only</strong><small>No real messages are sent.</small></div></div>
+      <a class="back-home" href="#home">Return to website</a>
+    </aside>
+    <div class="app-main">
+      <header class="app-topbar"><button class="icon-btn app-menu" id="app-menu" aria-label="Open workspace navigation" data-icon="menu"></button><div class="app-crumb" id="app-crumb">Daily check-in</div><div class="app-top-right"><span class="weather-tag" id="weather-tag"><span data-icon="snowflake"></span> Cold-wave mode</span><button class="icon-btn account-btn" data-route="app/settings" aria-label="Demo profile"><span>RK</span></button></div></header>
+      <section id="app-content" aria-label="Workspace content" tabindex="-1"></section>
+      <div id="toast" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</div>
+</main>
+<dialog id="modal"><div id="modal-body"></div></dialog>
+<script src="app.js"></script>
+<script src="enhance.js"></script>
+</body></html>
